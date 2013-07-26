@@ -1,2 +1,3 @@
 Welcome to the AndroidIM wiki!
-[Installation Tutorial][Installation-Tutorial]
+
+[Installation-Tutorial](https://github.com/Pirngruber/AndroidIM/wiki/Installation-Tutorial)
