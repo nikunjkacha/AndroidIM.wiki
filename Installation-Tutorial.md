@@ -38,6 +38,7 @@ else if you have downloaded the Zip you'll have to use the Eclipse Import functi
 You'll have to configure 1 thing in the code for your Environment.
 * In src/at.vcity.androidIM/communication/SocketOperator.java 
 `24. 	private static final String AUTHENTICATION_SERVER_ADDRESS = "http://192.168.7.5/android-im/";`
+
 change the "192.168.7.5" to the IP-Adress of your Server (where the WebAPI is reachable)
 
 
