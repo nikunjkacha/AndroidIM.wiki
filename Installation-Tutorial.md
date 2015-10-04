@@ -45,7 +45,4 @@ change the "192.168.7.5" to the IP-Adress of your Server (where the WebAPI is re
 ## You should be able to run this project now and use all the yet buildt in features
 
 
-Bests,
-Pirngruber Dominik
-
 
